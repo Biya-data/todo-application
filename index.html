@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Daily Tasks</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize and track your daily tasks</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add New Task</h2>
+
+            <form>
+                <label for="task-title">Task Title</label>
+                <input type="text" id="task-title" placeholder="Enter task title">
+
+                <label for="due-date">Due Date</label>
+                <input type="date" id="due-date">
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Tasks</h2>
+
+            <nav>
+                <button>All</button>
+                <button>Active</button>
+                <button>Completed</button>
+            </nav>
+
+            <ul>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Complete MERN assignment</span>
+                    <span>High</span>
+                    <span>Due: 25 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Practice HTML</span>
+                    <span>Medium</span>
+                    <span>Due: 27 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span>Learn CSS Grid</span>
+                    <span>Low</span>
+                    <span>Due: 28 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Practice JavaScript</span>
+                    <span>High</span>
+                    <span>Due: 29 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Complete Git practice</span>
+                    <span>Medium</span>
+                    <span>Due: 30 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Daily Tasks</p>
+    </footer>
+
+</body>
+</html>
